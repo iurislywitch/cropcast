@@ -1,0 +1,36 @@
+country,kg/ha target,% of trend target,table,crop_family,run,vs,years,mean_rmse_diff,ci95_low,ci95_high,share_years_better,p_wilcoxon
+argentina,710.1,720.1,rmse,,,,,,,,,
+brazil,690.2,689.0,rmse,,,,,,,,,
+usa,691.1,735.8,rmse,,,,,,,,,
+all,694.6,716.8,rmse,,,,,,,,,
+argentina,0.284,0.264,skill_by_crop,corn,,,,,,,,
+argentina,0.282,0.256,skill_by_crop,cotton,,,,,,,,
+argentina,0.247,0.222,skill_by_crop,sorghum,,,,,,,,
+argentina,0.309,0.312,skill_by_crop,soybean,,,,,,,,
+argentina,0.226,0.232,skill_by_crop,wheat,,,,,,,,
+brazil,0.203,0.204,skill_by_crop,corn,,,,,,,,
+brazil,0.32,0.232,skill_by_crop,cotton,,,,,,,,
+brazil,0.165,0.171,skill_by_crop,sorghum,,,,,,,,
+brazil,0.304,0.309,skill_by_crop,soybean,,,,,,,,
+brazil,0.146,0.137,skill_by_crop,wheat,,,,,,,,
+usa,0.264,0.199,skill_by_crop,corn,,,,,,,,
+usa,-0.046,0.105,skill_by_crop,cotton,,,,,,,,
+usa,0.239,0.242,skill_by_crop,sorghum,,,,,,,,
+usa,0.221,0.219,skill_by_crop,soybean,,,,,,,,
+usa,0.172,0.206,skill_by_crop,wheat,,,,,,,,
+all,0.252,0.228,skill_by_crop,all,,,,,,,,
+argentina,,,tests,corn,% of trend target,kg/ha target,10.0,22.274,-27.996,67.057,0.3,0.275
+argentina,,,tests,cotton,% of trend target,kg/ha target,10.0,15.544,-13.767,40.054,0.3,0.322
+argentina,,,tests,sorghum,% of trend target,kg/ha target,10.0,28.407,4.523,52.829,0.3,0.084
+argentina,,,tests,soybean,% of trend target,kg/ha target,10.0,-1.163,-19.347,11.258,0.3,0.492
+argentina,,,tests,wheat,% of trend target,kg/ha target,10.0,-6.604,-22.987,9.667,0.6,0.492
+brazil,,,tests,corn,% of trend target,kg/ha target,10.0,-0.105,-24.582,20.711,0.3,0.625
+brazil,,,tests,cotton,% of trend target,kg/ha target,10.0,27.533,5.188,52.66,0.2,0.064
+brazil,,,tests,sorghum,% of trend target,kg/ha target,10.0,-2.644,-16.295,11.282,0.5,0.77
+brazil,,,tests,soybean,% of trend target,kg/ha target,10.0,-5.362,-26.572,12.735,0.6,0.922
+brazil,,,tests,wheat,% of trend target,kg/ha target,10.0,6.094,-4.432,16.94,0.3,0.432
+usa,,,tests,corn,% of trend target,kg/ha target,10.0,78.75,35.228,129.191,0.1,0.01
+usa,,,tests,cotton,% of trend target,kg/ha target,10.0,-25.499,-39.765,-12.257,0.8,0.01
+usa,,,tests,sorghum,% of trend target,kg/ha target,10.0,0.588,-34.414,37.058,0.6,0.77
+usa,,,tests,soybean,% of trend target,kg/ha target,10.0,0.048,-9.118,10.68,0.6,1.0
+usa,,,tests,wheat,% of trend target,kg/ha target,10.0,-23.453,-34.654,-11.75,0.8,0.01

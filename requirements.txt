@@ -1,0 +1,16 @@
+earthengine-api
+geobr
+geopandas
+joblib
+lightgbm
+matplotlib
+numpy
+pandas
+pyarrow
+python-dotenv
+requests
+scikit-learn
+scipy
+shapely
+statsmodels
+tqdm

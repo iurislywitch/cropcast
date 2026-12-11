@@ -1,0 +1,6 @@
+country,with farm,without farm,table,run,vs,years,mean_rmse_diff,ci95_low,ci95_high,share_years_better,p_wilcoxon
+argentina,736.3,735.2,rmse,,,,,,,,
+usa,679.6,674.5,rmse,,,,,,,,
+all,697.3,693.5,rmse,,,,,,,,
+argentina,,,tests,with farm,without farm,10.0,2.937,-13.112,18.504,0.4,0.695
+usa,,,tests,with farm,without farm,10.0,4.266,-6.001,14.579,0.3,0.275

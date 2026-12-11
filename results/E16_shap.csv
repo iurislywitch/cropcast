@@ -1,0 +1,18 @@
+crop,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,table,index,corn | input,corn | kg_ha,cotton | input,cotton | kg_ha,sorghum | input,sorghum | kg_ha,soybean | input,soybean | kg_ha,wheat | input,wheat | kg_ha
+corn,17.3,18.7,9.1,14.5,21.3,17.0,38.1,103.9,53.7,51.1,47.1,54.5,45.4,96.0,11.8,26.4,by_period,,,,,,,,,,,
+cotton,8.4,9.4,21.4,29.4,8.2,12.3,39.7,69.7,38.1,26.3,16.1,23.8,38.5,77.9,7.9,17.8,by_period,,,,,,,,,,,
+sorghum,18.8,21.7,38.2,30.3,21.6,22.4,47.6,97.3,76.6,34.6,22.3,43.5,51.4,114.0,11.3,22.5,by_period,,,,,,,,,,,
+soybean,11.2,13.1,5.5,9.1,10.3,9.7,21.7,45.3,29.7,22.2,18.9,28.1,27.2,58.6,7.6,15.5,by_period,,,,,,,,,,,
+wheat,15.1,12.1,20.8,21.4,19.7,20.7,58.0,89.6,58.7,26.7,22.9,35.5,14.4,37.5,9.5,16.4,by_period,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,top_inputs,0.0,trend_pred,498.2,trend_pred,344.0,nirv_auc_anom,179.2,trend_pred,190.0,trend_pred,277.5
+,,,,,,,,,,,,,,,,,top_inputs,1.0,nirv_auc_anom,224.3,nirv_auc_anom,90.4,trend_pred,178.5,nirv_auc_anom,124.4,nirv_auc_anom,137.4
+,,,,,,,,,,,,,,,,,top_inputs,2.0,mean3_vs_trend,174.7,cond_ge_p17,73.6,mean3_vs_trend,162.2,mean3_vs_trend,59.0,mean3_vs_trend,116.1
+,,,,,,,,,,,,,,,,,top_inputs,3.0,yield_mean3,96.5,yield_mean3,60.3,cond_ge_p17,111.9,cond_ge_p17,51.9,win_lswi_anom,59.4
+,,,,,,,,,,,,,,,,,top_inputs,4.0,yield_lag1,91.1,yield_lag1,58.3,lswi_p11,66.1,win_lswi_anom,45.3,lswi_p11,50.2
+,,,,,,,,,,,,,,,,,top_inputs,5.0,lag1_vs_trend,85.0,lswi_p11,40.7,lag1_vs_trend,64.5,lag1_vs_trend,38.2,frost_days_gw,44.8
+,,,,,,,,,,,,,,,,,top_inputs,6.0,cond_ge_p17,84.9,cond_ge_p16,35.7,win_lswi_anom,62.9,precip_chirps_mm_m4,36.1,lag1_vs_trend,41.6
+,,,,,,,,,,,,,,,,,top_inputs,7.0,win_lswi_anom,74.8,win_hot30_days,34.6,cond_ge_p16,45.4,lswi_p11,31.1,yield_mean3,38.9
+,,,,,,,,,,,,,,,,,top_inputs,8.0,lswi_p11,62.8,win_lswi_anom,34.6,ndvi_peak_anom,40.7,evi_m5,29.2,cond_ge_p17,34.7
+,,,,,,,,,,,,,,,,,top_inputs,9.0,win_tmax_c_anom,41.4,mean3_vs_trend,33.0,lswi_p12,37.7,yield_lag1,27.9,ndvi_peak_anom,32.6
+,,,,,,,,,,,,,,,,,top_inputs,10.0,cond_ge_p16,39.6,irrigated_share,29.2,precip_chirps_mm_m4,36.2,cond_ge_p16,24.5,cond_ge_p11,32.5
+,,,,,,,,,,,,,,,,,top_inputs,11.0,evi_m5,39.0,lag1_vs_trend,28.6,win_tmax_c_anom,31.9,ndvi_peak_anom,24.4,cond_ge_p10,29.9

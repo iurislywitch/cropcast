@@ -1,0 +1,12 @@
+country,RMSE | squared error,RMSE | Huber,MAE | squared error,MAE | Huber,table,normal seasons | squared error,normal seasons | Huber,extreme seasons | squared error,extreme seasons | Huber,run,vs,years,mean_rmse_diff,ci95_low,ci95_high,share_years_better,p_wilcoxon
+argentina,710.1,722.3,517.2,520.5,overall,,,,,,,,,,,,
+brazil,690.2,692.6,470.1,471.4,overall,,,,,,,,,,,,
+usa,691.1,691.3,483.5,482.1,overall,,,,,,,,,,,,
+all,694.6,698.0,485.5,486.0,overall,,,,,,,,,,,,
+argentina,,,,,by_season_type,632.1,637.0,1578.6,1649.8,,,,,,,,
+brazil,,,,,by_season_type,591.7,587.2,1696.5,1745.1,,,,,,,,
+usa,,,,,by_season_type,648.8,648.3,1632.1,1643.4,,,,,,,,
+all,,,,,by_season_type,626.5,625.8,1647.8,1691.1,,,,,,,,
+argentina,,,,,tests,,,,,Huber,squared error,10.0,10.18,-8.335,24.321,0.2,0.16
+brazil,,,,,tests,,,,,Huber,squared error,10.0,2.957,-8.119,13.893,0.3,0.322
+usa,,,,,tests,,,,,Huber,squared error,10.0,0.781,-7.617,9.21,0.4,0.846

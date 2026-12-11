@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+config/keys.env
+*.env
+!config/keys.env.example
+
+# Data (~15 GB, rebuilt by the notebooks); see data/README.md
+data/*
+!data/README.md

@@ -1,0 +1,37 @@
+var,h,skill_sarima,skill_persistence,corr_sarima,coverage_80,region_seasons,table,crop,1,2,3,index,0,without outlook,with SARIMA outlook,run,vs,years,mean_rmse_diff,ci95_low,ci95_high,share_years_better,p_wilcoxon
+NDVI,1.0,0.244,-0.059,0.617,0.89,400.0,outlook,,,,,,,,,,,,,,,,
+NDVI,2.0,0.027,-0.477,0.032,0.812,400.0,outlook,,,,,,,,,,,,,,,,
+NDVI,3.0,0.012,-0.591,0.054,0.815,400.0,outlook,,,,,,,,,,,,,,,,
+soil water,1.0,0.073,-0.212,0.462,0.765,400.0,outlook,,,,,,,,,,,,,,,,
+soil water,2.0,-0.007,-0.398,0.156,0.712,400.0,outlook,,,,,,,,,,,,,,,,
+soil water,3.0,0.002,-0.344,0.101,0.645,400.0,outlook,,,,,,,,,,,,,,,,
+NDVI,,,,,,,outlook_by_crop,corn,0.275,0.059,-0.024,,,,,,,,,,,,
+NDVI,,,,,,,outlook_by_crop,cotton,0.258,0.025,0.001,,,,,,,,,,,,
+NDVI,,,,,,,outlook_by_crop,sorghum,0.328,0.149,0.072,,,,,,,,,,,,
+NDVI,,,,,,,outlook_by_crop,soybean,0.22,0.043,-0.029,,,,,,,,,,,,
+NDVI,,,,,,,outlook_by_crop,wheat,0.192,-0.037,0.084,,,,,,,,,,,,
+soil water,,,,,,,outlook_by_crop,corn,0.005,-0.01,0.006,,,,,,,,,,,,
+soil water,,,,,,,outlook_by_crop,cotton,0.126,-0.017,-0.012,,,,,,,,,,,,
+soil water,,,,,,,outlook_by_crop,sorghum,-0.02,-0.056,-0.069,,,,,,,,,,,,
+soil water,,,,,,,outlook_by_crop,soybean,0.045,-0.017,0.013,,,,,,,,,,,,
+soil water,,,,,,,outlook_by_crop,wheat,0.141,0.019,0.007,,,,,,,,,,,,
+,,,,,,,dry_seasons,,,,,SARIMA,0.34,,,,,,,,,,
+,,,,,,,dry_seasons,,,,,persistence,0.32,,,,,,,,,,
+,,,,,,,dry_seasons,,,,,chance,0.2,,,,,,,,,,
+,,,,,,,dry_seasons,,,,,dry region-seasons,80.0,,,,,,,,,,
+,,,,,,,yield_skill,corn,,,,,,0.091,0.082,,,,,,,,
+,,,,,,,yield_skill,cotton,,,,,,0.071,0.071,,,,,,,,
+,,,,,,,yield_skill,sorghum,,,,,,0.145,0.143,,,,,,,,
+,,,,,,,yield_skill,soybean,,,,,,0.047,0.042,,,,,,,,
+,,,,,,,yield_skill,wheat,,,,,,0.118,0.133,,,,,,,,
+,,,,,,,yield_skill,all,,,,,,0.091,0.084,,,,,,,,
+,,,,,,,yield_tests,corn,,,,,,,,with SARIMA outlook,without outlook,10.0,11.053,-15.572,39.775,0.4,0.695
+,,,,,,,yield_tests,cotton,,,,,,,,with SARIMA outlook,without outlook,10.0,-0.255,-3.683,2.822,0.4,1.0
+,,,,,,,yield_tests,sorghum,,,,,,,,with SARIMA outlook,without outlook,10.0,6.312,-28.298,46.722,0.4,0.846
+,,,,,,,yield_tests,soybean,,,,,,,,with SARIMA outlook,without outlook,10.0,2.168,-3.225,7.761,0.4,0.492
+,,,,,,,yield_tests,wheat,,,,,,,,with SARIMA outlook,without outlook,10.0,-11.901,-24.814,-0.139,0.5,0.232
+,,,,,,,national,corn,,,,,,3.48,3.57,,,,,,,,
+,,,,,,,national,cotton,,,,,,4.87,5.12,,,,,,,,
+,,,,,,,national,sorghum,,,,,,10.71,11.79,,,,,,,,
+,,,,,,,national,soybean,,,,,,2.77,2.95,,,,,,,,
+,,,,,,,national,wheat,,,,,,5.18,4.68,,,,,,,,

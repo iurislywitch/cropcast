@@ -1,0 +1,28 @@
+country,LightGBM quantiles | coverage_80,LightGBM quantiles | width_kg_ha,LightGBM quantiles | width_pct_yield,LightGBM quantiles | interval_score,fixed width | coverage_80,fixed width | width_kg_ha,fixed width | width_pct_yield,fixed width | interval_score,calibrated quantiles | coverage_80,calibrated quantiles | width_kg_ha,calibrated quantiles | width_pct_yield,calibrated quantiles | interval_score,table,crop_family,run,vs,years,mean_score_diff,share_years_better,p_wilcoxon,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+argentina,0.673,1329.991,34.496,2457.253,0.816,2436.957,63.207,3400.885,0.798,1683.199,43.657,2382.682,intervals,,,,,,,,,,,,,,,,,
+brazil,0.658,1114.399,27.638,2261.144,0.842,2077.807,51.532,3115.438,0.798,1467.053,36.384,2164.236,intervals,,,,,,,,,,,,,,,,,
+usa,0.622,1138.15,17.453,2423.166,0.87,2507.714,38.455,3067.145,0.798,1609.737,24.685,2236.746,intervals,,,,,,,,,,,,,,,,,
+argentina,0.72,,33.221,,0.858,,60.149,,0.795,,39.222,,by_crop,corn,,,,,,,,,,,,,,,,
+argentina,0.746,,49.951,,0.774,,64.717,,0.795,,53.979,,by_crop,cotton,,,,,,,,,,,,,,,,
+argentina,0.801,,40.901,,0.835,,59.88,,0.795,,41.067,,by_crop,sorghum,,,,,,,,,,,,,,,,
+argentina,0.648,,33.059,,0.794,,64.8,,0.799,,44.25,,by_crop,soybean,,,,,,,,,,,,,,,,
+argentina,0.67,,40.344,,0.826,,68.06,,0.798,,54.568,,by_crop,wheat,,,,,,,,,,,,,,,,
+brazil,0.704,,32.859,,0.824,,55.741,,0.8,,41.509,,by_crop,corn,,,,,,,,,,,,,,,,
+brazil,0.827,,18.637,,0.9,,31.023,,0.787,,16.984,,by_crop,cotton,,,,,,,,,,,,,,,,
+brazil,0.713,,43.643,,0.757,,58.416,,0.794,,54.086,,by_crop,sorghum,,,,,,,,,,,,,,,,
+brazil,0.634,,22.46,,0.853,,47.502,,0.798,,30.907,,by_crop,soybean,,,,,,,,,,,,,,,,
+brazil,0.609,,41.163,,0.804,,71.53,,0.795,,62.582,,by_crop,wheat,,,,,,,,,,,,,,,,
+usa,0.62,,15.651,,0.89,,36.81,,0.8,,22.276,,by_crop,corn,,,,,,,,,,,,,,,,
+usa,0.632,,35.911,,0.887,,56.345,,0.801,,49.032,,by_crop,cotton,,,,,,,,,,,,,,,,
+usa,0.712,,52.841,,0.79,,78.165,,0.79,,67.439,,by_crop,sorghum,,,,,,,,,,,,,,,,
+usa,0.613,,16.091,,0.872,,36.686,,0.798,,23.512,,by_crop,soybean,,,,,,,,,,,,,,,,
+usa,0.647,,36.251,,0.786,,56.005,,0.792,,48.228,,by_crop,wheat,,,,,,,,,,,,,,,,
+argentina,,,,,,,,,,,,,tests,,calibrated quantiles,fixed width,10.0,-1042.78,1.0,0.002,,,,,,,,,,
+brazil,,,,,,,,,,,,,tests,,calibrated quantiles,fixed width,10.0,-940.149,1.0,0.002,,,,,,,,,,
+usa,,,,,,,,,,,,,tests,,calibrated quantiles,fixed width,10.0,-821.735,1.0,0.002,,,,,,,,,,
+argentina,,,,,,,,,,,,,tests,,calibrated quantiles,LightGBM quantiles,10.0,-77.19,0.6,0.193,,,,,,,,,,
+brazil,,,,,,,,,,,,,tests,,calibrated quantiles,LightGBM quantiles,10.0,-99.193,0.9,0.004,,,,,,,,,,
+usa,,,,,,,,,,,,,tests,,calibrated quantiles,LightGBM quantiles,10.0,-185.694,1.0,0.002,,,,,,,,,,
+argentina,,,,,,,,,,,,,coverage_by_year,,,,,,,,0.7056845263729675,0.836005811686802,0.8736411307295335,0.795143243455087,0.8475267015712207,0.7465999203054949,0.8372113845962386,0.5902781415569254,0.8606491225155574,0.8651777086916824
+brazil,,,,,,,,,,,,,coverage_by_year,,,,,,,,0.7237694497744576,0.8354835769182442,0.8583174172837301,0.8238972283628796,0.8022186977929814,0.760139280040988,0.7675485095373085,0.8632406871916992,0.7609252920978787,0.7889504446035183
+usa,,,,,,,,,,,,,coverage_by_year,,,,,,,,0.6923404055620815,0.8730947858603714,0.8741799096078146,0.762217980898847,0.8857673394655644,0.7395136411030746,0.7610023162418363,0.7717766884435546,0.7973387753987983,0.8189428096127781

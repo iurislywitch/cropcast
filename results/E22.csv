@@ -1,0 +1,33 @@
+var,seasonal difference (E21),monthly normal + ARMA,monthly normal + ARMA + seasonal AR,table,h,index,0,crop,without outlook,E21 outlook,E22 outlook,run,vs,years,mean_rmse_diff,ci95_low,ci95_high,share_years_better,p_wilcoxon
+NDVI,0.004104246565872938,0.0034676715881853206,-0.015292488827075753,choice,,,,,,,,,,,,,,,
+soil water,0.07291047273147284,0.08157206005048619,0.06393669183989725,choice,,,,,,,,,,,,,,,
+NDVI,0.244,0.187,0.163,outlook_test,1.0,,,,,,,,,,,,,,
+NDVI,0.027,-0.023,-0.044,outlook_test,2.0,,,,,,,,,,,,,,
+NDVI,0.012,-0.022,-0.021,outlook_test,3.0,,,,,,,,,,,,,,
+soil water,0.073,0.055,0.025,outlook_test,1.0,,,,,,,,,,,,,,
+soil water,-0.007,-0.005,-0.025,outlook_test,2.0,,,,,,,,,,,,,,
+soil water,0.002,0.007,0.009,outlook_test,3.0,,,,,,,,,,,,,,
+,,,,dry_seasons,,chosen variant,0.36,,,,,,,,,,,,
+,,,,dry_seasons,,seasonal difference (E21),0.34,,,,,,,,,,,,
+,,,,dry_seasons,,chance,0.2,,,,,,,,,,,,
+,,,,yield_skill,,,,corn,0.091,0.082,0.087,,,,,,,,
+,,,,yield_skill,,,,cotton,0.071,0.071,0.084,,,,,,,,
+,,,,yield_skill,,,,sorghum,0.145,0.143,0.126,,,,,,,,
+,,,,yield_skill,,,,soybean,0.047,0.042,0.048,,,,,,,,
+,,,,yield_skill,,,,wheat,0.118,0.133,0.141,,,,,,,,
+,,,,yield_skill,,,,all,0.091,0.084,0.089,,,,,,,,
+,,,,yield_tests,,,,corn,,,,E21 outlook,without outlook,10.0,11.053,-15.572,39.775,0.4,0.695
+,,,,yield_tests,,,,cotton,,,,E21 outlook,without outlook,10.0,-0.255,-3.683,2.822,0.4,1.0
+,,,,yield_tests,,,,sorghum,,,,E21 outlook,without outlook,10.0,6.312,-28.298,46.722,0.4,0.846
+,,,,yield_tests,,,,soybean,,,,E21 outlook,without outlook,10.0,2.168,-3.225,7.761,0.4,0.492
+,,,,yield_tests,,,,wheat,,,,E21 outlook,without outlook,10.0,-11.901,-24.814,-0.139,0.5,0.232
+,,,,yield_tests,,,,corn,,,,E22 outlook,without outlook,10.0,1.891,-28.128,40.769,0.6,0.695
+,,,,yield_tests,,,,cotton,,,,E22 outlook,without outlook,10.0,-2.467,-5.204,0.081,0.6,0.193
+,,,,yield_tests,,,,sorghum,,,,E22 outlook,without outlook,10.0,29.878,-13.853,73.756,0.3,0.322
+,,,,yield_tests,,,,soybean,,,,E22 outlook,without outlook,10.0,-0.88,-7.785,6.556,0.6,0.695
+,,,,yield_tests,,,,wheat,,,,E22 outlook,without outlook,10.0,-16.235,-31.364,-1.256,0.9,0.037
+,,,,national,,,,corn,3.48,3.57,3.55,,,,,,,,
+,,,,national,,,,cotton,4.87,5.12,4.81,,,,,,,,
+,,,,national,,,,sorghum,10.71,11.79,11.68,,,,,,,,
+,,,,national,,,,soybean,2.77,2.95,2.93,,,,,,,,
+,,,,national,,,,wheat,5.18,4.68,4.81,,,,,,,,
